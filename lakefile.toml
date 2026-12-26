@@ -1,0 +1,6 @@
+name = "depthProfile"
+version = "1.0.0"
+defaultTargets = ["Certificate"]
+
+[[lean_lib]]
+name = "Certificate"
